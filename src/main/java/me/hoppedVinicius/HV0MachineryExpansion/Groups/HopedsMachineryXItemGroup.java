@@ -1,19 +1,19 @@
-package me.hoppedVinicius.MysticalExpansion.Groups;
+package me.hoppedVinicius.HV0MachineryExpansion.Groups;
 
 
 import io.github.thebusybiscuit.slimefun4.libraries.dough.items.CustomItemStack;
-import me.hoppedVinicius.MysticalExpansion.MysticalExpansion;
+import me.hoppedVinicius.HV0MachineryExpansion.HV0MachineryExpansion;
 import org.bukkit.Material;
 import org.bukkit.NamespacedKey;
 
-public class MysticalExpansionItemGroup {
+public class HopedsMachineryXItemGroup {
     public static MainFlexGroup MAIN;
     public static DummyItemGroup MACHINES;
     public static DummyItemGroup RESOURCES;
     public static DummyItemGroup TOOLS;
     public static DummyItemGroup BOSSES;
 
-    public static void setup(MysticalExpansion plugin) {
+    public static void setup(HV0MachineryExpansion plugin) {
         MAIN = new MainFlexGroup(
                 new NamespacedKey(plugin, "sf_main"),
                 new CustomItemStack(Material.NETHER_STAR, "§l§6Slime §dMystical")

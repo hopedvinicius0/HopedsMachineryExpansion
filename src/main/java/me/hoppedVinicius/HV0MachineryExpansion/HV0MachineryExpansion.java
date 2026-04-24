@@ -1,18 +1,18 @@
-package me.hoppedVinicius.MysticalExpansion;
+package me.hoppedVinicius.HV0MachineryExpansion;
 
-import me.hoppedVinicius.MysticalExpansion.Groups.MysticalExpansionItemGroup;
+import me.hoppedVinicius.HV0MachineryExpansion.Groups.HopedsMachineryXItemGroup;
 
 import org.bukkit.plugin.java.JavaPlugin;
 import io.github.thebusybiscuit.slimefun4.api.SlimefunAddon;
 
 
 
-public class MysticalExpansion extends JavaPlugin implements SlimefunAddon {
+public class HV0MachineryExpansion extends JavaPlugin implements SlimefunAddon {
 
     @Override
     public void onEnable() {
         try {
-            MysticalExpansionItemGroup.setup(this);
+            HopedsMachineryXItemGroup.setup(this);
 
 
 

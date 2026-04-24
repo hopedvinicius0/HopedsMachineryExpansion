@@ -1,4 +1,4 @@
-package me.hoppedVinicius.MysticalExpansion.Groups;
+package me.hoppedVinicius.HV0MachineryExpansion.Groups;
 
 import io.github.thebusybiscuit.slimefun4.api.items.groups.FlexItemGroup;
 import io.github.thebusybiscuit.slimefun4.api.player.PlayerProfile;
@@ -33,9 +33,9 @@ public class MainFlexGroup extends FlexItemGroup {
 
         // Slot 20 - MÁQUINAS
         menu.addItem(20, new CustomItemStack(Material.FURNACE, "§x§5§4§D§A§F§4M§x§5§4§C§8§E§Bá§x§5§4§B§7§E§2q§x§5§4§A§5§D§9u§x§5§4§9§3§D§1i§x§5§4§8§1§C§8n§x§5§4§7§0§B§Fa§x§5§4§5§E§B§6s"), (p, slot, item, action) -> {
-            if (MysticalExpansionItemGroup.MACHINES != null) {
+            if (HopedsMachineryXItemGroup.MACHINES != null) {
                 profile.getGuideHistory().add(this, 1);
-                SlimefunGuide.openItemGroup(profile, MysticalExpansionItemGroup.MACHINES, mode, 1);
+                SlimefunGuide.openItemGroup(profile, HopedsMachineryXItemGroup.MACHINES, mode, 1);
             }
             return false;
         });
